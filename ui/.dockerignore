@@ -1,0 +1,21 @@
+# répertoires lourds / inutiles
+node_modules
+**/__pycache__
+**/.venv
+.venv
+.git
+.gitignore
+.DS_Store
+
+# tout ce qui n'est pas nécessaire au run Streamlit
+*.csv
+*.xlsx
+*.parquet
+*.pkl
+*.pt
+*.bin
+*.safetensors
+models/
+data/
+notebooks/
+

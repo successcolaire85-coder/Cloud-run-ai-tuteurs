@@ -1,0 +1,15 @@
+# Serveur web
+flask==3.0.2
+gunicorn==22.0.0
+
+# NLP / modèles
+transformers==4.43.3
+torch==2.3.1           # CPU (via pip), ok pour Cloud Run
+safetensors==0.4.5
+sentencepiece==0.2.0
+
+# Numérique
+numpy==1.26.4
+
+# (optionnel pour débogage/JSON strict, enlève si tu veux)
+orjson==3.10.7
